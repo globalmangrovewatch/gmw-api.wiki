@@ -1,9 +1,10 @@
+# Mangrove Restoration Tracking Tool (MRTT) API
+
 ## Introduction
-This repo provides the API for MRTT forms. For a better description of the project, see MRTT UI's [project description](https://github.com/globalmangrovewatch/gmw-users/blob/main/mrtt-ui/README.md#product-description-and-motivation).
+This repo provides the API for MRTT forms (MRTT UI). For a better description of the project, see MRTT UI's [project description](https://github.com/globalmangrovewatch/gmw-users/blob/main/mrtt-ui/README.md#product-description-and-motivation).
 
 ## MRTT data organization
 <img src="./assets/mrtt-db.svg" alt="MRTT tables" />
-
 
 ## User management
 ### Sign-up
